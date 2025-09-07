@@ -222,4 +222,6 @@ MIT
 
 ## More info
 
+See details [here](https://github.com/ptx2/gymnasticon/pull/89)
+
 Read the development notes [here](https://ptx2.net/posts/unbricking-a-bike-with-a-raspberry-pi).
